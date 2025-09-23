@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
     title: "K mobile massage",
-    description: "K mobile massage. 24Hours, 365 Days a Year. Seoul, Korea mobile massage.",
-    keywords: ["mobile massage", "seoul massage", "outcall massage", "korea mobile massage"],
+    description: "K mobile massage. 24Hours, 365 Days a Year. outcall massage seoul, home massage seoul, hotel massage seoul, mobile massage korea",
+    keywords: ["mobile massage", "seoul massage", "outcall massage", "korea mobile massage, home massage seoul"],
     robots: {
         index: true,
         follow: true,

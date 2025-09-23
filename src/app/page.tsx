@@ -60,8 +60,7 @@ export default function Home() {
                     Easy & Transparent Payment
                   </p>
                   <p className="text-base sm:text-lg text-gray-100 font-medium">
-                    Cash, bank transfer, or card accepted <br className="sm:hidden"/>
-                    <span className="text-gray-400">(card payments subject to 10% VAT)</span>
+                    Cash or bank transfer accepted <br className="sm:hidden"/>
                   </p>
                   <ul className="text-sm sm:text-base text-gray-400 list-disc list-inside space-y-1">
                     <li>No advance payment required</li>
